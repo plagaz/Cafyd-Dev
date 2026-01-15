@@ -20,15 +20,15 @@ export const JobCard = ({ job }: JobCardProps) => {
   // Determine styles for featured vs regular
   if (isFeatured) {
     return (
-      <div className="group relative flex flex-col p-6 bg-linear-to-br from-[#0d1b13] to-[#1a3326] rounded-3xl shadow-xl shadow-black/10 text-white overflow-hidden transition-all duration-300 hover:scale-[1.02]">
+      <div className="group relative flex flex-col p-6 bg-linear-to-br from-secondary to-[#1a3326] rounded-3xl shadow-xl shadow-black/10 text-white overflow-hidden transition-all duration-300 hover:scale-[1.02]">
         <div className="absolute top-0 right-0 w-32 h-32 bg-primary/20 rounded-full blur-[80px] -mr-10 -mt-10"></div>
         
         <div className="flex items-start justify-between mb-6 relative z-10">
           <div className="size-14 rounded-2xl bg-white/10 backdrop-blur-md flex items-center justify-center text-primary shadow-inner">
             <span className="material-symbols-outlined text-3xl">{categoryIcon}</span>
           </div>
-          <span className="px-3 py-1 rounded bg-primary text-[#0d1b13] text-[10px] font-black uppercase tracking-widest">
-            Destacado
+          <span className="px-3 py-1 rounded bg-primary text-secondary text-[10px] font-black uppercase tracking-widest">
+            Destacado 
           </span>
         </div>
 
