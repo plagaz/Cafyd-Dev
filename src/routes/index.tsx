@@ -1,0 +1,1 @@
+export { allRoutes as routes, publicRoutes, privateRoutes } from './types';
